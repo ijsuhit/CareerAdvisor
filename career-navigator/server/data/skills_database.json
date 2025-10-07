@@ -1,0 +1,84 @@
+{
+  "technical_skills": {
+    "product_management": [
+      {
+        "skill": "SQL",
+        "category": "Technical",
+        "importance": "Critical",
+        "learning_time": "2 months",
+        "free_resources": [
+          "Mode Analytics SQL Tutorial",
+          "SQLBolt interactive lessons",
+          "Khan Academy SQL course"
+        ],
+        "paid_courses": [
+          "Udacity SQL for Data Analysis (₹0 audit)",
+          "Coursera SQL Specialization (₹2,500)"
+        ],
+        "practice_projects": [
+          "Analyze e-commerce sales data",
+          "Build customer segmentation dashboard",
+          "Create cohort analysis report"
+        ]
+      },
+      {
+        "skill": "Product Analytics",
+        "category": "Technical",
+        "importance": "Critical",
+        "learning_time": "3 months",
+        "free_resources": [
+          "Google Analytics Academy",
+          "Mixpanel University",
+          "Amplitude Learn"
+        ],
+        "paid_courses": [
+          "Reforge Product Analytics (₹25,000 but worth it)",
+          "Product School Analytics course (₹15,000)"
+        ],
+        "practice_projects": [
+          "Set up GA4 for a website",
+          "Build funnel analysis dashboard",
+          "Run A/B test analysis"
+        ]
+      }
+    ],
+    "data_analysis": [
+      {
+        "skill": "Python",
+        "category": "Programming",
+        "importance": "High",
+        "learning_time": "2-3 months for basics",
+        "free_resources": [
+          "Python.org tutorial",
+          "Codecademy Python",
+          "Google Python Class"
+        ],
+        "libraries_to_learn": ["pandas", "numpy", "matplotlib", "seaborn"],
+        "practice_projects": [
+          "Data cleaning and analysis project",
+          "Automate Excel reports",
+          "Web scraping mini-project"
+        ]
+      }
+    ]
+  },
+  "soft_skills": {
+    "communication": {
+      "importance": "Critical for all roles",
+      "how_to_develop": [
+        "Write case studies of products you use",
+        "Present to friends/colleagues monthly",
+        "Join Toastmasters or similar",
+        "Start a blog explaining concepts"
+      ]
+    },
+    "stakeholder_management": {
+      "importance": "Critical for PM, useful for all",
+      "how_to_develop": [
+        "Lead cross-functional project at work",
+        "Volunteer to coordinate team events",
+        "Practice influence without authority"
+      ]
+    }
+  }
+}

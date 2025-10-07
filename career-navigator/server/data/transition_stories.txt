@@ -1,0 +1,40 @@
+REAL CAREER TRANSITION STORIES
+
+STORY 1: Mechanical Engineer → Product Manager
+Name: Arjun K.
+Timeline: 9 months
+Salary: ₹8L → ₹18L
+
+Background:
+- BE Mechanical, 3 years at automotive company
+- Frustrated with limited growth in core engineering
+- Discovered PM through a mentor
+
+Transition Strategy:
+Month 1-2: Learning fundamentals
+- Read "Inspired" by Marty Cagan, "Cracking the PM Interview"
+- Took free Coursera "Digital Product Management"  
+- Learned SQL basics (Mode Analytics tutorials)
+
+Month 3-4: Building skills
+- Product School course (₹15k investment)
+- SQL intermediate (practiced on Kaggle datasets)
+- Started writing product teardowns on LinkedIn (gained 500 followers)
+
+Month 5-6: Portfolio building
+- Analyzed 10 products with detailed case studies
+- Rebuilt a feature from scratch (Swiggy checkout redesign mockup)
+- Learned Figma basics for wireframing
+
+Month 7-9: Job search
+- Applied to 50+ APM/PM roles
+- Got 8 interviews
+- Landed APM role at B2B SaaS startup
+
+Key Success Factors:
+- Engineering background was an asset (understood tech constraints)
+- Leveraged domain knowledge (automotive → mobility products)
+- Built public portfolio (LinkedIn case studies got noticed)
+- Targeted startups (more open to non-traditional backgrounds)
+
+Advice: "Don't hide your engineering background - it's your superpower as a PM. You understand technical trade-offs better than most MBAs."
